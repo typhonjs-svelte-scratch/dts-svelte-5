@@ -4,9 +4,6 @@
     * A test header that is long and has
     * several lines with a bunch of extra data.
     *
-    * @implements {(import('../types.ts').ITest)} Some test interface
-    * @implements {(import('../types.ts').ITest2)} Some test interface
-    *
     * @param onTestFooBar - Yo This is multi-line
     * and stuff
     *

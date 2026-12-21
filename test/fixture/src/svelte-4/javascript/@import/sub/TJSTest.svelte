@@ -45,7 +45,7 @@
 
    const dispatch = createEventDispatcher();
 
-   /** @type {HTMLDivElement} */
+   /** @type {HTMLDivElement|undefined} */
    let divEl;
 
    function test()

@@ -45,7 +45,6 @@
     * Sets the current value of `typeAlias`.
     *
     * @param {TypeAlias | undefined} value
-    * @returns {void}
     */
    export function setTypeAlias(value) { typeAlias = value; }
 </script>
