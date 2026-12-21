@@ -1,0 +1,5 @@
+.idea
+.DS_Store
+/.dts
+/node_modules
+/test/fixture/output
